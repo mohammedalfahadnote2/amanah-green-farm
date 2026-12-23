@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amanah Green Farm | مزرعة الأمانة الخضراء — مواشي وألبان محلية</title>
+<meta name="description" content="توريد المواشي المحلية ومنتجات الألبان ومشتقاتها بعقود سنوية للمطاعم والفنادق ومحلات بيع المواشي في ماليزيا — توصيل مجاني للطلبات فوق 300 رينغيت، دفع جزئي وآجل للعقود، وتغطية خاصة لصباح وساراواك — حل مستدام متوافق مع رؤية 2030">
+<style>
+  :root{
+    --green:#0f5132; --green-light:#198754; --gold:#c9a227;
+    --cream:#f8f9f4; --dark:#1a1a1a; --muted:#6b7280; --wa:#25D366;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+  body{background:var(--cream);color:var(--dark);line-height:1.7}
+  a{text-decoration:none;color:inherit}
+  .container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+  header{background:#fff;box-shadow:0 2px 20px rgba(0,0,0,.06);position:sticky;top:0;z-index:100}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;flex-wrap:wrap;gap:10px}
+  .logo{display:flex;align-items:center;gap:10px;font-size:1.3rem;font-weight:800;color:var(--green)}
+  .logo span{color:var(--gold)}
+  .logo-icon{width:40px;height:40px;background:linear-gradient(135deg,var(--green),var(--green-light));border-radius:50%;display:grid;place-items:center;color:#fff;font-size:1.2rem}
+  nav ul{display:flex;gap:13px;list-style:none;flex-wrap:wrap}
+  nav a{font-weight:600;color:var(--dark);transition:.3s;font-size:.86rem}
+  nav a:hover{color:var(--green-light)}
+  .lang-switch{display:flex;gap:6px}
+  .lang-switch button{background:none;border:1px solid #ddd;padding:6px 10px;border-radius:6px;cursor:pointer;font-size:.82rem;transition:.3s}
+  .lang-switch button.active{background:var(--green);color:#fff;border-color:var(--green)}
+
+  .hero{background:linear-gradient(135deg,rgba(15,81,50,.93),rgba(25,135,84,.82)),url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=1600&q=80') center/cover;color:#fff;padding:100px 0;text-align:center}
+  .hero h1{font-size:2.8rem;font-weight:800;margin-bottom:18px;line-height:1.35}
+  .hero p{font-size:1.2rem;max-width:840px;margin:0 auto 30px;opacity:.95}
+  .hero-badge{display:inline-block;background:var(--gold);color:#fff;padding:8px 20px;border-radius:30px;font-weight:700;font-size:.84rem;margin-bottom:22px}
+  .btn{display:inline-block;padding:13px 30px;border-radius:8px;font-weight:700;transition:.3s;border:none;cursor:pointer;font-size:.98rem}
+  .btn-primary{background:var(--gold);color:#fff}
+  .btn-primary:hover{background:#b08f1f;transform:translateY(-2px)}
+  .btn-outline{background:transparent;color:#fff;border:2px solid #fff;margin-inline-start:10px}
+  .btn-outline:hover{background:#fff;color:var(--green)}
+  .btn-dark{background:var(--dark);color:#fff}
+  .btn-dark:hover{background:#000;transform:translateY(-2px)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{background:var(--green-light);transform:translateY(-2px)}
+
+  .stats{background:#fff;padding:45px 0;box-shadow:0 4px 20px rgba(0,0,0,.04)}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+  .stat h3{font-size:2.2rem;color:var(--green);font-weight:800}
+  .stat p{color:var(--muted);font-size:.92rem}
+
+  .adv-strip{background:linear-gradient(135deg,var(--green),#0a3622);color:#fff;padding:26px 0}
+  .adv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .adv-item{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:14px 16px;transition:.3s}
+  .adv-item:hover{background:rgba(255,255,255,.15);transform:translateY(-3px)}
+  .adv-ico{font-size:1.7rem;flex-shrink:0}
+  .adv-item strong{display:block;font-size:.96rem;color:#fff}
+  .adv-item span{color:#d7e8dd;font-size:.78rem}
+
+  section{padding:75px 0}
+  .section-title{text-align:center;margin-bottom:50px}
+  .section-title h2{font-size:2.1rem;color:var(--green);font-weight:800;margin-bottom:10px}
+  .section-title p{color:var(--muted);max-width:680px;margin:0 auto}
+  .section-title .underline{width:70px;height:4px;background:var(--gold);margin:16px auto;border-radius:2px}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{background:#fff;padding:32px 24px;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s;border-top:4px solid var(--green)}
+  .card:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(15,81,50,.12)}
+  .card-icon{width:56px;height:56px;background:rgba(25,135,84,.12);color:var(--green);border-radius:12px;display:grid;place-items:center;font-size:1.7rem;margin-bottom:16px}
+  .card h3{color:var(--green);margin-bottom:10px;font-size:1.2rem}
+  .card p{color:var(--muted);font-size:.95rem}
+
+  .dairy{background:var(--cream)}
+  .dairy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .d-card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s;display:flex;flex-direction:column}
+  .d-card:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(15,81,50,.12)}
+  .d-img{width:100%;height:190px;object-fit:cover;display:block;background:#eef3ee}
+  .d-body{padding:22px 20px 24px;display:flex;flex-direction:column;flex:1}
+  .d-body h3{color:var(--green);font-size:1.15rem;margin-bottom:8px}
+  .d-body p{color:var(--muted);font-size:.93rem;flex:1}
+  .d-tag{display:inline-block;margin-top:14px;background:rgba(25,135,84,.12);color:var(--green);font-size:.8rem;font-weight:700;padding:5px 12px;border-radius:20px;align-self:flex-start}
+  .dairy-cta{text-align:center;margin-top:40px}
+
+  .gallery{background:#fff}
+  .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .g-item{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 6px 20px rgba(0,0,0,.08);background:#e9efe9}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .g-item:hover img{transform:scale(1.08)}
+  .g-cap{position:absolute;inset:auto 0 0 0;background:linear-gradient(transparent,rgba(10,40,25,.92));color:#fff;padding:22px 16px 12px;font-weight:600;font-size:.95rem}
+
+  .why{background:var(--cream)}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+  .why-list{list-style:none}
+  .why-list li{display:flex;gap:14px;margin-bottom:18px;font-size:1.02rem}
+  .why-list .check{width:28px;height:28px;background:var(--green);color:#fff;border-radius:50%;display:grid;place-items:center;flex-shrink:0;font-size:.88rem}
+  .why-visual{background:linear-gradient(135deg,var(--green),var(--green-light));border-radius:20px;padding:45px;color:#fff;text-align:center}
+  .why-visual h3{font-size:1.7rem;margin-bottom:14px}
+  .why-visual p{opacity:.92}
+
+  .vision{background:linear-gradient(135deg,var(--green),#0a3622);color:#fff;text-align:center}
+  .vision h2{font-size:2.1rem;margin-bottom:18px;font-weight:800}
+  .vision p{max-width:750px;margin:0 auto;opacity:.95;font-size:1.08rem}
+
+  .testimonials{background:var(--cream)}
+  .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .t-card{background:#fff;padding:30px 26px;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:.35s;border-bottom:4px solid var(--gold);display:flex;flex-direction:column}
+  .t-card:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(15,81,50,.12)}
+  .t-stars{color:var(--gold);letter-spacing:2px;margin-bottom:12px;font-size:1.05rem}
+  .t-quote{color:#374151;font-size:.98rem;margin-bottom:22px;flex:1}
+  .t-quote::before{content:"❝";color:var(--gold);font-size:1.6rem;display:block;margin-bottom:4px;line-height:1}
+  .t-author{display:flex;align-items:center;gap:12px}
+  .t-avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--green-light));color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.05rem;flex-shrink:0}
+  .t-author strong{display:block;color:var(--dark);font-size:.96rem}
+  .t-author span{color:var(--muted);font-size:.84rem}
+
+  .dp-section{background:#fff}
+  .dp-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .dp-box{background:var(--cream);border:1px solid #e8ebe5;border-radius:16px;padding:30px 28px;box-shadow:0 6px 24px rgba(0,0,0,.04)}
+  .dp-box h3{color:var(--green);font-size:1.3rem;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+  .dp-box .dp-sub{color:var(--muted);font-size:.9rem;margin-bottom:20px}
+  .dp-list{list-style:none}
+  .dp-list li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed #dbe4dc;font-size:.96rem}
+  .dp-list li:last-child{border-bottom:none}
+  .dp-list .dpi{font-size:1.25rem;flex-shrink:0;width:30px;text-align:center}
+  .dp-list strong{color:var(--dark);display:block;font-size:.95rem}
+  .dp-list span{color:var(--muted);font-size:.88rem}
+  .dp-note{margin-top:18px;background:#fff8e6;border:1px dashed var(--gold);color:#7a5c00;border-radius:12px;padding:13px 16px;font-size:.88rem}
+  .pay-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .pay-badge{background:#fff;border:1px solid #e2e6e2;border-radius:10px;padding:9px 14px;font-weight:700;font-size:.82rem;color:var(--green);display:flex;align-items:center;gap:7px;box-shadow:0 3px 10px rgba(0,0,0,.04)}
+
+  .location{background:#fff}
+  .map-wrap{border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.1);border:1px solid #e5e7eb}
+  .map-wrap iframe{width:100%;height:420px;border:0;display:block}
+  .loc-info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  .loc-chip{background:var(--cream);border:1px solid #e8ebe5;border-radius:12px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start}
+  .loc-chip .ico{font-size:1.3rem;flex-shrink:0}
+  .loc-chip strong{display:block;font-size:.95rem;color:var(--dark)}
+  .loc-chip span{color:var(--muted);font-size:.88rem}
+  .loc-note{margin-top:18px;background:#fff8e6;border:1px dashed var(--gold);color:#7a5c00;border-radius:12px;padding:14px 18px;font-size:.92rem;display:flex;gap:10px;align-items:flex-start}
+  .loc-note .ico{font-size:1.2rem;flex-shrink:0}
+
+  .visit-cta{background:linear-gradient(135deg,var(--gold),#a8851a);color:#fff;text-align:center;padding:60px 0}
+  .visit-cta h2{font-size:2rem;font-weight:800;margin-bottom:12px}
+  .visit-cta p{max-width:640px;margin:0 auto 26px;opacity:.96}
+
+  .contact{background:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}
+  .contact-info h3{color:var(--green);margin-bottom:20px;font-size:1.35rem}
+  .contact-item{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
+  .contact-item .ico{width:44px;height:44px;background:rgba(25,135,84,.12);color:var(--green);border-radius:10px;display:grid;place-items:center;font-size:1.15rem;flex-shrink:0}
+  .contact-item strong{display:block;color:var(--dark)}
+  .contact-item span,.contact-item a{color:var(--muted);font-size:.93rem;word-break:break-all}
+  .contact-item a:hover{color:var(--green-light)}
+  .wa-item .ico{background:rgba(37,211,102,.15);color:#128C7E}
+  .wa-item a{color:#128C7E;font-weight:700}
+  .pay-item .ico{background:rgba(201,162,39,.15);color:#8a6d10}
+  form input,form textarea{width:100%;padding:13px;border:1px solid #e0e0e0;border-radius:8px;margin-bottom:14px;font-size:.98rem;transition:.3s;font-family:inherit}
+  form input:focus,form textarea:focus{outline:none;border-color:var(--green-light);box-shadow:0 0 0 3px rgba(25,135,84,.1)}
+  form textarea{resize:vertical;min-height:120px}
+  .btn-wa{background:var(--wa);color:#fff;width:100%;display:flex;align-items:center;justify-content:center;gap:10px}
+  .btn-wa:hover{background:#1eb958;transform:translateY(-2px)}
+  .pay-note{margin-top:14px;background:rgba(25,135,84,.08);border:1px dashed var(--green-light);color:var(--green);border-radius:10px;padding:12px 14px;font-size:.88rem;font-weight:600;text-align:center;line-height:1.6}
+
+  footer{background:var(--dark);color:#ccc;padding:55px 0 20px}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:35px;margin-bottom:35px}
+  footer h4{color:#fff;margin-bottom:16px;font-size:1.02rem}
+  footer p,footer li{font-size:.9rem;margin-bottom:9px;color:#aaa}
+  footer ul{list-style:none}
+  footer a:hover{color:var(--gold)}
+  .footer-bottom{border-top:1px solid #333;padding-top:18px;text-align:center;font-size:.84rem;color:#888}
+
+  .wa-float{position:fixed;bottom:22px;left:22px;width:60px;height:60px;background:var(--wa);border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.45);z-index:200;transition:.3s;animation:waPulse 2s infinite}
+  .wa-float:hover{transform:scale(1.1);background:#1eb958}
+  .wa-float svg{width:32px;height:32px;fill:#fff}
+  .wa-label{position:absolute;left:72px;background:#111;color:#fff;padding:8px 14px;border-radius:8px;font-size:.85rem;white-space:nowrap;opacity:0;pointer-events:none;transition:.3s}
+  .wa-float:hover .wa-label{opacity:1}
+  @keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+  @media(max-width:900px){
+    .stats-grid,.cards,.why-grid,.contact-grid,.gallery-grid,.t-grid,.loc-info,.dairy-grid,.dp-grid{grid-template-columns:1fr}
+    .adv-grid{grid-template-columns:1fr 1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    nav ul{display:none}
+    .hero h1{font-size:1.9rem}
+    .hero p{font-size:1rem}
+    .btn-outline{margin-inline-start:0;margin-top:10px}
+    .wa-label{display:none}
+    .wa-float{width:56px;height:56px;bottom:16px;left:16px}
+    .map-wrap iframe{height:320px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="logo">
+      <div class="logo-icon">🌿</div>
+      Amanah <span>Green</span> Farm
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home" data-i18n="nav_home">الرئيسية</a></li>
+        <li><a href="#services" data-i18n="nav_services">خدماتنا</a></li>
+        <li><a href="#dairy" data-i18n="nav_dairy">الألبان</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">معرض الصور</a></li>
+        <li><a href="#testimonials" data-i18n="nav_testimonials">آراء العملاء</a></li>
+        <li><a href="#delivery" data-i18n="nav_delivery">التوصيل والدفع</a></li>
+        <li><a href="#location" data-i18n="nav_location">الموقع</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch">
+      <button class="active" data-lang="ar" onclick="setLang('ar', this)">العربية</button>
+      <button data-lang="en" onclick="setLang('en', this)">EN</button>
+      <button data-lang="ms" onclick="setLang('ms', this)">BM</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-badge" data-i18n="badge">🌾 مواشي • 🥛 ألبان • 🚚 توصيل مجاني • 💵 دفع مرن • 📆 تقسيط للعقود</div>
+    <h1 id="hero-title" data-i18n="hero_title">ثقة محلية… استدامة خضراء</h1>
+    <p id="hero-sub" data-i18n="hero_sub">توريد مواشي محلية عالية الجودة ومنتجات الألبان ومشتقاتها الطازجة بعقود سنوية للمطاعم والفنادق ومحلات بيع المواشي — توصيل مجاني للطلبات فوق 300 رينغيت ودفع مرن (عند الاستلام / تحويل / FPX / DuitNow / محافظ رقمية) مع إمكانية الدفع الجزئي والآجل للعقود السنوية.</p>
+    <a href="#contact" class="btn btn-primary" id="btn-quote" data-i18n="btn_quote">اطلب عرض سعر</a>
+    <a href="#services" class="btn btn-outline" id="btn-learn" data-i18n="btn_learn">تعرف علينا</a>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="container stats-grid">
+    <div class="stat"><h3>100%</h3><p data-i18n="stat1">منتج محلي ماليزي</p></div>
+    <div class="stat"><h3>365</h3><p data-i18n="stat2">يوم إمداد مستقر سنوياً</p></div>
+    <div class="stat"><h3>0%</h3><p data-i18n="stat3">انقطاع في سلسلة التبريد</p></div>
+    <div class="stat"><h3>2030</h3><p data-i18n="stat4">متوافق مع رؤية الحكومة</p></div>
+  </div>
+</div>
+
+<div class="adv-strip">
+  <div class="container adv-grid">
+    <div class="adv-item">
+      <span class="adv-ico">🚚</span>
+      <div><strong data-i18n="adv1_t">توصيل مجاني</strong><span data-i18n="adv1_p">للطلبات فوق 300 MYR</span></div>
+    </div>
+    <div class="adv-item">
+      <span class="adv-ico">📆</span>
+      <div><strong data-i18n="adv2_t">دفع جزئي / آجل</strong><span data-i18n="adv2_p">للعقود السنوية + COD / FPX / محافظ</span></div>
+    </div>
+    <div class="adv-item">
+      <span class="adv-ico">✅</span>
+      <div><strong data-i18n="adv3_t">حلال 100%</strong><span data-i18n="adv3_p">شهادة معتمدة</span></div>
+    </div>
+    <div class="adv-item">
+      <span class="adv-ico">🏝️</span>
+      <div><strong data-i18n="adv4_t">تغطية شاملة</strong><span data-i18n="adv4_p">شبه الجزيرة + صباح وساراواك</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="services_title">خدماتنا</h2>
+      <div class="underline"></div>
+      <p data-i18n="services_sub">حلول توريد متكاملة للمواشي والألبان مصممة لقطاع الضيافة والمطاعم ومحلات بيع المواشي</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">📜</div>
+        <h3 data-i18n="c1_t">عقود سنوية</h3>
+        <p data-i18n="c1_p">كميات وأوزان وأسعار متفق عليها مسبقاً — حماية كاملة من تقلبات السوق ونقص المخزون.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">✅</div>
+        <h3 data-i18n="c2_t">شهادة حلال</h3>
+        <p data-i18n="c2_p">التزام صارم بمعايير الحلال (MS1500) وسلامة سلسلة التبريد مع شفافية كاملة في المصدر.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚚</div>
+        <h3 data-i18n="c3_t">توصيل مجاني مضمون</h3>
+        <p data-i18n="c3_p">توصيل مجاني لجميع الطلبات التعاقدية التي تتجاوز 300 رينغيت داخل شبه الجزيرة الماليزية، مع تغطية خاصة لصباح وساراواك عبر شركاء لوجستيين معتمدين.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💳</div>
+        <h3 data-i18n="c4_t">طرق دفع مرنة</h3>
+        <p data-i18n="c4_p">الدفع عند الاستلام، تحويل بنكي، FPX، DuitNow، المحافظ الرقمية، والدفع الجزئي/الآجل للعقود السنوية (مقدم 30% والباقي خلال 30 يوماً أو دفعات شهرية) — اختر ما يناسبك.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌱</div>
+        <h3 data-i18n="c5_t">منتج محلي</h3>
+        <p data-i18n="c5_p">دعم المنتج الماليزي وتعزيز ثقافة الاستهلاك المحلي تماشياً مع سياسة الأمن الغذائي.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🤝</div>
+        <h3 data-i18n="c6_t">دعم مخصص</h3>
+        <p data-i18n="c6_p">مدير حساب مخصص لكل عميل — استجابة سريعة وتقارير دورية عن الأداء.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dairy" id="dairy">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="dairy_t">الألبان ومشتقاتها</h2>
+      <div class="underline"></div>
+      <p data-i18n="dairy_sub">حليب طازج ومنتجات ألبان محلية عالية الجودة — من مزارعنا إلى مطابخكم وفنادقكم بعقود سنوية</p>
+    </div>
+
+    <div class="dairy-grid">
+
+      <div class="d-card">
+        <img class="d-img" src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=800&q=80" alt="Fresh local milk" loading="lazy">
+        <div class="d-body">
+          <h3 data-i18n="d1_t">حليب طازج محلي</h3>
+          <p data-i18n="d1_p">حليب طازج 100% من مزارعنا المحلية، مبستر ومبرد وفق أعلى معايير السلامة الغذائية.</p>
+          <span class="d-tag" data-i18n="d1_tag">طازج يومياً</span>
+        </div>
+      </div>
+
+      <div class="d-card">
+        <img class="d-img" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80" alt="Fresh yogurt and laban" loading="lazy">
+        <div class="d-body">
+          <h3 data-i18n="d2_t">زبادي ولبن طازج</h3>
+          <p data-i18n="d2_p">زبادي طبيعي ولبن مخمّر بطرق تقليدية، مثالي للمطابخ العربية والفنادق والمخابز.</p>
+          <span class="d-tag" data-i18n="d2_tag">بدون إضافات</span>
+        </div>
+      </div>
+
+      <div class="d-card">
+        <img class="d-img" src="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=800&q=80" alt="Fresh cheese" loading="lazy">
+        <div class="d-body">
+          <h3 data-i18n="d3_t">أجبان طازجة</h3>
+          <p data-i18n="d3_p">أجبان بيضاء وحلوم وأجبان طرية تُصنع أسبوعياً بكميات تعاقدية ثابتة.</p>
+          <span class="d-tag" data-i18n="d3_tag">تصنيع محلي</span>
+        </div>
+      </div>
+
+      <div class="d-card">
+        <img class="d-img" src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=800&q=80" alt="Butter and ghee" loading="lazy">
+        <div class="d-body">
+          <h3 data-i18n="d4_t">زبدة وسمن</h3>
+          <p data-i18n="d4_p">زبدة طبيعية وسمن بلدي معتّق من حليب محلي — نكهة أصيلة وثبات في الجودة.</p>
+          <span class="d-tag" data-i18n="d4_tag">نكهة أصيلة</span>
+        </div>
+      </div>
+
+      <div class="d-card">
+        <img class="d-img" src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=800&q=80" alt="Chilled dairy in cold chain" loading="lazy">
+        <div class="d-body">
+          <h3 data-i18n="d5_t">كريمة وقشطة</h3>
+          <p data-i18n="d5_p">كريمة خفق وقشطة طازجة بعبوات مطبخية مناسبة للحلويات والمشروبات الساخنة.</p>
+          <span class="d-tag" data-i18n="d5_tag">سلسلة تبريد</span>
+        </div>
+      </div>
+
+      <div class="d-card">
+        <img class="d-img" src="https://images.unsplash.com/photo-1559598467-f8b76c8155d0?w=800&q=80" alt="Labneh and dips" loading="lazy">
+        <div class="d-body">
+          <h3 data-i18n="d6_t">لبنة ومقبلات ألبان</h3>
+          <p data-i18n="d6_p">لبنة مصفّاة ومقبلات ألبان جاهزة للتقديم — عبوات حسب طلب مطعمك.</p>
+          <span class="d-tag" data-i18n="d6_tag">جاهز للتقديم</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="dairy-cta">
+      <a href="#contact" class="btn btn-green" data-i18n="dairy_btn">اطلب قائمة الأسعار التعاقدية</a>
+    </div>
+  </div>
+</section>
+
+<section id="livestock" class="gallery">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="live_t">المواشي المحلية</h2>
+      <div class="underline"></div>
+      <p data-i18n="live_sub">أغنام وماعز وأبقار محلية بصحة موثقة — أوزان وسلالات وتوريد مجدول على مدار السنة</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🐐</div>
+        <h3 data-i18n="l1_t">أغنام وماعز</h3>
+        <p data-i18n="l1_p">سلالات جاموسية ومحلية بأوزان حية من 20 إلى 45 كجم، مع شهادة صحية قبل التسليم.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🐄</div>
+        <h3 data-i18n="l2_t">أبقار وثيران</h3>
+        <p data-i18n="l2_p">توريد مجدول للمطاعم والمسالخ بعقود شهرية أو سنوية وبأوزان مطابقة لمواصفاتك.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧾</div>
+        <h3 data-i18n="l3_t">توثيق وشهادة صحية</h3>
+        <p data-i18n="l3_p">كل دفعة مرفقة بمستندات المنشأ والشهادة الصحية وتقرير المطابقة قبل الشحن.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="gallery_t">معرض الصور</h2>
+      <div class="underline"></div>
+      <p data-i18n="gallery_sub">لمحة من المزرعة ومنتجاتنا اليومية وسلسلة التبريد قبل التسليم</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=900&q=80" alt="Green pasture and cattle" loading="lazy">
+        <div class="g-cap" data-i18n="g1">مراعٍ خضراء ورعي طبيعي</div>
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=900&q=80" alt="Local livestock" loading="lazy">
+        <div class="g-cap" data-i18n="g2">مواشٍ محلية بصحة موثقة</div>
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=900&q=80" alt="Farm operations" loading="lazy">
+        <div class="g-cap" data-i18n="g3">إدارة يومية للمزرعة</div>
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=900&q=80" alt="Bottled fresh milk" loading="lazy">
+        <div class="g-cap" data-i18n="g4">تعبئة الحليب الطازج</div>
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=900&q=80" alt="Dairy products" loading="lazy">
+        <div class="g-cap" data-i18n="g5">منتجات ألبان طازجة</div>
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=900&q=80" alt="Cold chain delivery" loading="lazy">
+        <div class="g-cap" data-i18n="g6">سلسلة تبريد حتى باب مطبخك</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="why_t">لماذا الأمانة الخضراء؟</h2>
+      <div class="underline"></div>
+      <p data-i18n="why_sub">لأن استمرارية إمدادك ليست تفصيلاً — بل أساس عمل مطبخك</p>
+    </div>
+    <div class="why-grid">
+      <ul class="why-list">
+        <li><span class="check">✓</span><span data-i18n="w1">أسعار مُثبّتة في العقد تحميك من تقلبات السوق المفاجئة.</span></li>
+        <li><span class="check">✓</span><span data-i18n="w2">جدول تسليم أسبوعي ثابت مع نافذة زمنية متفق عليها.</span></li>
+        <li><span class="check">✓</span><span data-i18n="w3">تتبع كامل من المزرعة إلى التسليم مع تقارير مطابقة.</span></li>
+        <li><span class="check">✓</span><span data-i18n="w4">فريق مبيعات يجيد العربية والإنجليزية والملايوية.</span></li>
+        <li><span class="check">✓</span><span data-i18n="w5">خيار الدفع الجزئي والآجل للعملاء المتعاقدين.</span></li>
+      </ul>
+      <div class="why-visual">
+        <h3 data-i18n="whyv_t">شراكة سنوية، لا صفقة عابرة</h3>
+        <p data-i18n="whyv_p">عقد واحد يغطي احتياجك من المواشي والألبان طوال العام — بكميات وأسعار ومواعيد تعرفها مسبقاً، وبمدير حساب يتابع طلبك من أول اتصال حتى آخر تسليم.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vision">
+  <div class="container">
+    <h2 data-i18n="vision_t">متوافقون مع رؤية ماليزيا 2030</h2>
+    <p data-i18n="vision_p">ندعم الأمن الغذائي الوطني عبر منتج محلي 100%، وتقليل الاعتماد على الاستيراد، ورفع كفاءة سلسلة التبريد — لأن استدامة المزرعة تعني استدامة مطبخك.</p>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="testi_t">آراء العملاء</h2>
+      <div class="underline"></div>
+      <p data-i18n="testi_sub">مطاعم وفنادق ومحلات مواشٍ تعتمد علينا في إمدادها اليومي</p>
+    </div>
+    <div class="t-grid">
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote" data-i18n="t1q">التزام بالمواعيد وسعر ثابت طوال السنة. توقفنا عن البحث عن مورّد بديل بعد أول عقد.</p>
+        <div class="t-author">
+          <div class="t-avatar">أ</div>
+          <div><strong data-i18n="t1n">أحمد الشامي</strong><span data-i18n="t1r">مدير مشتريات — مطعم شامي، كوالالمبور</span></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote" data-i18n="t2q">جودة الألبان ثابتة أسبوعاً بعد أسبوع، وسلسلة التبريد تصلنا سليمة تماماً كل مرة.</p>
+        <div class="t-author">
+          <div class="t-avatar">ن</div>
+          <div><strong data-i18n="t2n">نور عائشة</strong><span data-i18n="t2r">مديرة مطبخ — فندق بوتراجايا</span></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-quote" data-i18n="t3q">الدفع الجزئي ساعدنا كثيراً في بداية الموسم، والتوثيق الصحي لكل دفعة يوفّر علينا وقتاً كبيراً.</p>
+        <div class="t-author">
+          <div class="t-avatar">ح</div>
+          <div><strong data-i18n="t3n">حسن بن يوسف</strong><span data-i18n="t3r">مالك محل مواشٍ — جوهور باهرو</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dp-section" id="delivery">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="dp_t">التوصيل والدفع</h2>
+      <div class="underline"></div>
+      <p data-i18n="dp_sub">شروط واضحة من البداية — توصيل مجاني فوق 300 رينغيت وخيارات دفع مرنة للعقود</p>
+    </div>
+    <div class="dp-grid">
+      <div class="dp-box">
+        <h3>🚚 <span data-i18n="dp_del_t">التوصيل</span></h3>
+        <p class="dp-sub" data-i18n="dp_del_sub">شبكة توصيل مبرّدة داخل شبه الجزيرة، وشركاء معتمدون لصباح وساراواك</p>
+        <ul class="dp-list">
+          <li><span class="dpi">✅</span><div><strong data-i18n="dl1_t">مجاني فوق 300 رينغيت</strong><span data-i18n="dl1_p">لكل طلب أو دفعة تعاقدية تتجاوز 300 MYR، داخل شبه الجزيرة الماليزية.</span></div></li>
+          <li><span class="dpi">❄️</span><div><strong data-i18n="dl2_t">نقل مبرّد</strong><span data-i18n="dl2_p">شاحنات مبرّدة وصناديق حرارية للمنتجات الطازجة، مع قياس حرارة عند التسليم.</span></div></li>
+          <li><span class="dpi">🗓️</span><div><strong data-i18n="dl3_t">جدول تسليم ثابت</strong><span data-i18n="dl3_p">يوم أو يومان محددان أسبوعياً لكل عميل، مع إشعار قبل التسليم بـ24 ساعة.</span></div></li>
+          <li><span class="dpi">🏝️</span><div><strong data-i18n="dl4_t">صباح وساراواك</strong><span data-i18n="dl4_p">تغطية عبر شركاء لوجستيين معتمدين، بشحن أسبوعي أو نصف شهري بحسب الحجم.</span></div></li>
+        </ul>
+        <div class="dp-note" data-i18n="dl_note">💰 رسوم توصيل رمزية تُطبّق فقط على الطلبات التي تقل عن 300 رينغيت، ويتم توضيحها في عرض السعر قبل التأكيد.</div>
+      </div>
+
+      <div class="dp-box">
+        <h3>💳 <span data-i18n="dp_pay_t">الدفع</span></h3>
+        <p class="dp-sub" data-i18n="dp_pay_sub">ادفع بالطريقة التي تناسب تدفقك النقدي — نقداً أو رقمياً أو بالتقسيط التعاقدي</p>
+        <ul class="dp-list">
+          <li><span class="dpi">💵</span><div><strong data-i18n="py1_t">عند الاستلام (COD)</strong><span data-i18n="py1_p">نقداً أو بالبطاقة عند التسليم مباشرة.</span></div></li>
+          <li><span class="dpi">🏦</span><div><strong data-i18n="py2_t">تحويل بنكي / DuitNow</strong><span data-i18n="py2_p">تحويل فوري أو دفع برمز DuitNow QR، وإيصال رسمي لكل عملية.</span></div></li>
+          <li><span class="dpi">🔐</span><div><strong data-i18n="py3_t">FPX والبطاقات</strong><span data-i18n="py3_p">دفع FPX عبر الإنترنت وبطاقات الائتمان/الخصم الرئيسية.</span></div></li>
+          <li><span class="dpi">📱</span><div><strong data-i18n="py4_t">محافظ رقمية</strong><span data-i18n="py4_p">Touch 'n Go eWallet وGrabPay وBoost — للطلبات الصغيرة والمتوسطة.</span></div></li>
+          <li><span class="dpi">📆</span><div><strong data-i18n="py5_t">جزئي / آجل للعقود</strong><span data-i18n="py5_p">مقدم 30% عند التوقيع، والباقي خلال 30 يوماً أو دفعات شهرية حسب حجم العقد.</span></div></li>
+        </ul>
+        <div class="pay-badges">
+          <span class="pay-badge">💳 COD</span>
+          <span class="pay-badge">🏦 Bank Transfer</span>
+          <span class="pay-badge">🔐 FPX</span>
+          <span class="pay-badge">📲 DuitNow QR</span>
+          <span class="pay-badge">📱 TnG eWallet</span>
+          <span class="pay-badge">📆 30% + 70%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="location" id="location">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="loc_t">موقعنا</h2>
+      <div class="underline"></div>
+      <p data-i18n="loc_sub">زورونا في المزرعة أو تواصلوا معنا لجدولة زيارة ميدانية لفريق مطبخكم</p>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://maps.google.com/maps?q=Sepang%2C%20Selangor%2C%20Malaysia&t=&z=11&ie=UTF8&iwloc=&output=embed" loading="lazy" title="Amanah Green Farm location"></iframe>
+    </div>
+    <div class="loc-info">
+      <div class="loc-chip">
+        <span class="ico">📍</span>
+        <div><strong data-i18n="loc1_t">عنوان المزرعة</strong><span data-i18n="loc1_p">كامبونغ الزراعي، سيبانغ، سيلانغور — ماليزيا</span></div>
+      </div>
+      <div class="loc-chip">
+        <span class="ico">🕘</span>
+        <div><strong data-i18n="loc2_t">ساعات العمل</strong><span data-i18n="loc2_p">السبت – الخميس: 8:00 ص – 6:00 م</span></div>
+      </div>
+      <div class="loc-chip">
+        <span class="ico">🚚</span>
+        <div><strong data-i18n="loc3_t">منطقة التغطية</strong><span data-i18n="loc3_p">كل الولايات في شبه الجزيرة + صباح وساراواك</span></div>
+      </div>
+    </div>
+    <div class="loc-note">
+      <span class="ico">📌</span>
+      <span data-i18n="loc_note">الزيارات بموعد مسبق فقط حفاظاً على إجراءات الأمن الحيوي في المزرعة — راسلونا على واتساب لتحديد الموعد.</span>
+    </div>
+  </div>
+</section>
+
+<section class="visit-cta">
+  <div class="container">
+    <h2 data-i18n="visit_t">جاهزون لخدمة مطبخك من الأسبوع القادم</h2>
+    <p data-i18n="visit_p">أرسل لنا احتياجك الشهري التقريبي، وسنعود إليك بعرض سعر تعاقدي ومجدول تسليم مناسب خلال يوم عمل واحد.</p>
+    <a href="https://wa.me/60123456789?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%D9%8A" class="btn btn-dark" data-i18n="visit_btn">تواصل على واتساب</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i18n="contact_t">اتصل بنا</h2>
+      <div class="underline"></div>
+      <p data-i18n="contact_sub">اطلب عرض سعر أو عقداً سنوياً — نجيب على كل استفسار خلال يوم عمل واحد</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3 data-i18n="ci_t">بيانات التواصل</h3>
+        <div class="contact-item">
+          <span class="ico">📍</span>
+          <div><strong data-i18n="ci_addr_t">العنوان</strong><span data-i18n="ci_addr_p">كامبونغ الزراعي، سيبانغ، سيلانغور، ماليزيا</span></div>
+        </div>
+        <div class="contact-item">
+          <span class="ico">📞</span>
+          <div><strong data-i18n="ci_phone_t">الهاتف</strong><a href="tel:+60123456789" dir="ltr">+60 12-345 6789</a></div>
+        </div>
+        <div class="contact-item wa-item">
+          <span class="ico">💬</span>
+          <div><strong data-i18n="ci_wa_t">واتساب (الأسرع)</strong><a href="https://wa.me/60123456789" dir="ltr">+60 12-345 6789</a></div>
+        </div>
+        <div class="contact-item">
+          <span class="ico">✉️</span>
+          <div><strong data-i18n="ci_mail_t">البريد الإلكتروني</strong><a href="mailto:info@amanahgreenfarm.com.my" dir="ltr">info@amanahgreenfarm.com.my</a></div>
+        </div>
+        <div class="contact-item pay-item">
+          <span class="ico">💳</span>
+          <div><strong data-i18n="ci_pay_t">الدفع</strong><span data-i18n="ci_pay_p">COD · تحويل بنكي · FPX · DuitNow · محافظ رقمية · جزئي/آجل للعقود</span></div>
+        </div>
+      </div>
+
+      <form onsubmit="sendWhatsApp(event)">
+        <input type="text" id="f-name" placeholder="الاسم" data-i18n-ph="ph_name" required>
+        <input type="tel" id="f-phone" placeholder="رقم الهاتف / واتساب" data-i18n-ph="ph_phone" required>
+        <input type="text" id="f-biz" placeholder="اسم المطعم / الفندق / المحل" data-i18n-ph="ph_biz">
+        <textarea id="f-msg" placeholder="احتياجك الشهري التقريبي (مواشي / ألبان) والمدينة" data-i18n-ph="ph_msg" required></textarea>
+        <button type="submit" class="btn btn-wa">💬 <span data-i18n="form_btn">أرسل الطلب على واتساب</span></button>
+        <div class="pay-note" data-i18n="form_note">🔒 بياناتك تُستخدم للرد على طلبك فقط — لا نشاركها مع أي طرف آخر.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Amanah <span style="color:var(--gold)">Green</span> Farm</h4>
+        <p data-i18n="f_about">مزرعة ماليزية متخصصة في توريد المواشي المحلية ومنتجات الألبان الطازجة بعقود سنوية للمطاعم والفنادق ومحلات بيع المواشي.</p>
+      </div>
+      <div>
+        <h4 data-i18n="f_links">روابط سريعة</h4>
+        <ul>
+          <li><a href="#services" data-i18n="nav_services">خدماتنا</a></li>
+          <li><a href="#dairy" data-i18n="nav_dairy">الألبان</a></li>
+          <li><a href="#delivery" data-i18n="nav_delivery">التوصيل والدفع</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="f_products">منتجاتنا</h4>
+        <ul>
+          <li><a href="#dairy" data-i18n="d1_t">حليب طازج محلي</a></li>
+          <li><a href="#dairy" data-i18n="d2_t">زبادي ولبن طازج</a></li>
+          <li><a href="#dairy" data-i18n="d3_t">أجبان طازجة</a></li>
+          <li><a href="#livestock" data-i18n="l1_t">أغنام وماعز</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="f_contact">تواصل</h4>
+        <p dir="ltr">+60 12-345 6789</p>
+        <p dir="ltr">info@amanahgreenfarm.com.my</p>
+        <p data-i18n="f_hours">السبت – الخميس: 8:00 ص – 6:00 م</p>
+      </div>
+    </div>
+    <div class="footer-bottom" data-i18n="f_bottom">© 2026 Amanah Green Farm. جميع الحقوق محفوظة — منتج محلي 100% وحلال معتمد.</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/60123456789" class="wa-float" aria-label="WhatsApp">
+  <span class="wa-label">واتساب</span>
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.5-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4C8.6 21.5 10.3 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C3.9 15 3.5 13.5 3.5 12 3.5 7.3 7.3 3.5 12 3.5S20.5 7.3 20.5 12 16.7 20.2 12 20.2z"/></svg>
+</a>
+
+
+<script>
+const I18N = {
+  en: {
+    nav_home:"Home", nav_services:"Services", nav_dairy:"Dairy", nav_gallery:"Gallery",
+    nav_testimonials:"Reviews", nav_delivery:"Delivery & Payment", nav_location:"Location", nav_contact:"Contact",
+    badge:"🌾 Livestock • 🥛 Dairy • 🚚 Free delivery • 💵 Flexible payment • 📆 Instalments on contracts",
+    hero_title:"Local Trust… Green Sustainability",
+    hero_sub:"High-quality local livestock and fresh dairy products supplied on annual contracts to restaurants, hotels and livestock retailers — free delivery on orders above RM300 and flexible payment (cash on delivery / bank transfer / FPX / DuitNow / e-wallets), with partial and deferred payment available on annual contracts.",
+    btn_quote:"Request a Quote", btn_learn:"About Us",
+    stat1:"Malaysian local produce", stat2:"Days of stable supply per year", stat3:"Cold-chain interruptions", stat4:"Aligned with national vision",
+    adv1_t:"Free delivery", adv1_p:"On orders above RM300",
+    adv2_t:"Partial / deferred payment", adv2_p:"For annual contracts + COD / FPX / e-wallets",
+    adv3_t:"100% Halal", adv3_p:"Certified compliance",
+    adv4_t:"Nationwide coverage", adv4_p:"Peninsula + Sabah & Sarawak",
+    services_title:"Our Services",
+    services_sub:"End-to-end livestock and dairy supply solutions built for hospitality, restaurants and livestock retailers",
+    c1_t:"Annual contracts", c1_p:"Volumes, weights and prices agreed in advance — full protection from market swings and stock shortages.",
+    c2_t:"Halal certification", c2_p:"Strict compliance with Halal standards (MS1500) and cold-chain safety, with full transparency on origin.",
+    c3_t:"Guaranteed free delivery", c3_p:"Free delivery on all contractual orders above RM300 within Peninsular Malaysia, with dedicated coverage for Sabah and Sarawak through appointed logistics partners.",
+    c4_t:"Flexible payment methods", c4_p:"Cash on delivery, bank transfer, FPX, DuitNow, e-wallets, and partial/deferred payment on annual contracts (30% deposit, balance within 30 days or in monthly instalments) — choose what fits you.",
+    c5_t:"Local produce", c5_p:"Supporting Malaysian produce and local consumption, in line with national food-security policy.",
+    c6_t:"Dedicated support", c6_p:"A dedicated account manager for every client — fast response and periodic performance reports.",
+    dairy_t:"Dairy & Derivatives", dairy_sub:"Fresh milk and premium local dairy — from our farm to your kitchens and hotels, on annual contracts",
+    d1_t:"Fresh local milk", d1_p:"100% fresh milk from our local farms, pasteurised and chilled to the highest food-safety standards.", d1_tag:"Fresh daily",
+    d2_t:"Fresh yogurt & laban", d2_p:"Natural yogurt and traditionally fermented laban, ideal for Arabic kitchens, hotels and bakeries.", d2_tag:"No additives",
+    d3_t:"Fresh cheeses", d3_p:"White cheese, halloumi and soft cheeses made weekly in fixed contractual volumes.", d3_tag:"Made locally",
+    d4_t:"Butter & ghee", d4_p:"Natural butter and aged traditional ghee from local milk — authentic flavour and consistent quality.", d4_tag:"Authentic flavour",
+    d5_t:"Cream & qishta", d5_p:"Whipping cream and fresh qishta in kitchen-ready packs, ideal for desserts and hot beverages.", d5_tag:"Cold chain",
+    d6_t:"Labneh & dairy dips", d6_p:"Strained labneh and ready-to-serve dairy dips — packed to your restaurant's requirements.", d6_tag:"Ready to serve",
+    dairy_btn:"Request the contract price list",
+    live_t:"Local Livestock", live_sub:"Healthy sheep, goats and cattle with documented health — weights, breeds and supply scheduled all year round",
+    l1_t:"Sheep & goats", l1_p:"Local and cross breeds with live weights from 20 to 45 kg, with a health certificate before delivery.",
+    l2_t:"Cattle & bulls", l2_p:"Scheduled supply for restaurants and abattoirs on monthly or annual contracts, at weights matching your specification.",
+    l3_t:"Documentation & health certificate", l3_p:"Every batch comes with origin documents, a health certificate and a conformity report before shipping.",
+    gallery_t:"Gallery", gallery_sub:"A glimpse of the farm, our daily products and the cold chain before delivery",
+    g1:"Green pastures and natural grazing", g2:"Local livestock with documented health", g3:"Daily farm operations",
+    g4:"Fresh milk bottling", g5:"Fresh dairy products", g6:"Cold chain to your kitchen door",
+    why_t:"Why Amanah Green?", why_sub:"Because continuity of your supply is not a detail — it is the foundation of your kitchen",
+    w1:"Contract-fixed prices that protect you from sudden market swings.",
+    w2:"A fixed weekly delivery schedule with an agreed time window.",
+    w3:"Full traceability from farm to delivery, with conformity reports.",
+    w4:"A sales team fluent in Arabic, English and Malay.",
+    w5:"Partial and deferred payment options for contracted clients.",
+    whyv_t:"An annual partnership, not a one-off deal",
+    whyv_p:"One contract covering your livestock and dairy needs all year — with volumes, prices and dates you know in advance, and an account manager who follows your order from first call to final delivery.",
+    vision_t:"Aligned with Malaysia's 2030 Vision",
+    vision_p:"We support national food security through 100% local produce, reduced dependence on imports and a more efficient cold chain — because a sustainable farm means a sustainable kitchen.",
+    testi_t:"Client Reviews", testi_sub:"Restaurants, hotels and livestock retailers who rely on us for their daily supply",
+    t1q:"Punctual and a fixed price all year. We stopped looking for another supplier after the first contract.",
+    t1n:"Ahmed Al-Shami", t1r:"Purchasing Manager — Levantine Restaurant, Kuala Lumpur",
+    t2q:"Dairy quality is consistent week after week, and the cold chain reaches us perfectly intact every time.",
+    t2n:"Nur Aisyah", t2r:"Kitchen Manager — Putrajaya Hotel",
+    t3q:"Partial payment really helped us at the start of the season, and the health documentation for each batch saves us a lot of time.",
+    t3n:"Hassan bin Yusof", t3r:"Livestock Retailer — Johor Bahru",
+    dp_t:"Delivery & Payment", dp_sub:"Clear terms from the start — free delivery above RM300 and flexible payment options for contracts",
+    dp_del_t:"Delivery", dp_del_sub:"A chilled delivery network across the Peninsula, and appointed partners for Sabah and Sarawak",
+    dl1_t:"Free above RM300", dl1_p:"On every order or contractual delivery above RM300, within Peninsular Malaysia.",
+    dl2_t:"Chilled transport", dl2_p:"Refrigerated trucks and thermal boxes for fresh products, with temperature checks at delivery.",
+    dl3_t:"Fixed delivery schedule", dl3_p:"One or two set days per week for each client, with a 24-hour delivery notice.",
+    dl4_t:"Sabah & Sarawak", dl4_p:"Coverage through appointed logistics partners, with weekly or fortnightly shipping depending on volume.",
+    dl_note:"💰 A nominal delivery fee applies only to orders below RM300, and is stated clearly in your quotation before confirmation.",
+    dp_pay_t:"Payment", dp_pay_sub:"Pay the way that suits your cash flow — cash, digital, or contractual instalments",
+    py1_t:"Cash on delivery (COD)", py1_p:"Cash or card at the point of delivery.",
+    py2_t:"Bank transfer / DuitNow", py2_p:"Instant transfer or DuitNow QR payment, with an official receipt for every transaction.",
+    py3_t:"FPX & cards", py3_p:"Online FPX payments and major credit/debit cards.",
+    py4_t:"Digital wallets", py4_p:"Touch 'n Go eWallet, GrabPay and Boost — for small and mid-size orders.",
+    py5_t:"Partial / deferred for contracts", py5_p:"30% deposit on signing, balance within 30 days or in monthly instalments depending on contract size.",
+    loc_t:"Our Location", loc_sub:"Visit the farm or contact us to arrange a site visit for your kitchen team",
+    loc1_t:"Farm address", loc1_p:"Kampung agriculture area, Sepang, Selangor — Malaysia",
+    loc2_t:"Opening hours", loc2_p:"Saturday – Thursday: 8:00 am – 6:00 pm",
+    loc3_t:"Coverage area", loc3_p:"All states in the Peninsula + Sabah and Sarawak",
+    loc_note:"Visits are by appointment only, to protect the farm's biosecurity measures — message us on WhatsApp to book a slot.",
+    visit_t:"Ready to serve your kitchen from next week",
+    visit_p:"Send us your approximate monthly requirement and we will come back with a contractual quotation and a suitable delivery schedule within one working day.",
+    visit_btn:"Chat on WhatsApp",
+    contact_t:"Contact Us", contact_sub:"Request a quotation or an annual contract — we answer every enquiry within one working day",
+    ci_t:"Contact details",
+    ci_addr_t:"Address", ci_addr_p:"Kampung agriculture area, Sepang, Selangor, Malaysia",
+    ci_phone_t:"Phone", ci_wa_t:"WhatsApp (fastest)", ci_mail_t:"Email",
+    ci_pay_t:"Payment", ci_pay_p:"COD · Bank transfer · FPX · DuitNow · e-wallets · partial/deferred for contracts",
+    ph_name:"Name", ph_phone:"Phone / WhatsApp number", ph_biz:"Restaurant / hotel / shop name",
+    ph_msg:"Your approximate monthly requirement (livestock / dairy) and your city",
+    form_btn:"Send the request on WhatsApp",
+    form_note:"🔒 Your details are used only to answer your enquiry — we never share them with anyone else.",
+    f_about:"A Malaysian farm specialising in local livestock and fresh dairy supplied on annual contracts to restaurants, hotels and livestock retailers.",
+    f_links:"Quick links", f_products:"Our products", f_contact:"Contact",
+    f_hours:"Saturday – Thursday: 8:00 am – 6:00 pm",
+    f_bottom:"© 2026 Amanah Green Farm. All rights reserved — 100% local produce and certified Halal."
+  },
+  ms: {
+    nav_home:"Utama", nav_services:"Perkhidmatan", nav_dairy:"Tenusu", nav_gallery:"Galeri",
+    nav_testimonials:"Ulasan", nav_delivery:"Penghantaran & Bayaran", nav_location:"Lokasi", nav_contact:"Hubungi",
+    badge:"🌾 Ternakan • 🥛 Tenusu • 🚚 Penghantaran percuma • 💵 Bayaran fleksibel • 📆 Ansuran kontrak",
+    hero_title:"Kepercayaan Tempatan… Kelestarian Hijau",
+    hero_sub:"Bekalan ternakan tempatan berkualiti tinggi dan produk tenusu segar melalui kontrak tahunan kepada restoran, hotel dan peniaga ternakan — penghantaran percuma untuk pesanan melebihi RM300 dan bayaran fleksibel (tunai semasa terima / pindahan bank / FPX / DuitNow / e-dompet), dengan bayaran separa dan tertunda untuk kontrak tahunan.",
+    btn_quote:"Dapatkan Sebut Harga", btn_learn:"Tentang Kami",
+    stat1:"Hasil tempatan Malaysia", stat2:"Hari bekalan stabil setahun", stat3:"Gangguan rantaian sejuk", stat4:"Selaras visi negara",
+    adv1_t:"Penghantaran percuma", adv1_p:"Pesanan melebihi RM300",
+    adv2_t:"Bayaran separa / tertunda", adv2_p:"Kontrak tahunan + COD / FPX / e-dompet",
+    adv3_t:"100% Halal", adv3_p:"Pematuhan bertauliah",
+    adv4_t:"Liputan menyeluruh", adv4_p:"Semenanjung + Sabah & Sarawak",
+    services_title:"Perkhidmatan Kami",
+    services_sub:"Penyelesaian bekalan ternakan dan tenusu menyeluruh untuk sektor hospitaliti, restoran dan peniaga ternakan",
+    c1_t:"Kontrak tahunan", c1_p:"Kuantiti, berat dan harga dipersetujui lebih awal — perlindungan penuh daripada turun naik pasaran dan kekurangan stok.",
+    c2_t:"Pensijilan Halal", c2_p:"Pematuhan ketat piawaian Halal (MS1500) dan keselamatan rantaian sejuk, dengan ketelusan penuh sumber.",
+    c3_t:"Penghantaran percuma dijamin", c3_p:"Penghantaran percuma untuk semua pesanan kontrak melebihi RM300 di Semenanjung Malaysia, dengan liputan khas Sabah dan Sarawak melalui rakan logistik dilantik.",
+    c4_t:"Kaedah bayaran fleksibel", c4_p:"Tunai semasa terima, pindahan bank, FPX, DuitNow, e-dompet, serta bayaran separa/tertunda untuk kontrak tahunan (deposit 30%, baki dalam 30 hari atau ansuran bulanan) — pilih yang sesuai.",
+    c5_t:"Hasil tempatan", c5_p:"Menyokong hasil Malaysia dan budaya penggunaan tempatan, selaras dasar keselamatan makanan negara.",
+    c6_t:"Sokongan khusus", c6_p:"Pengurus akaun khusus bagi setiap pelanggan — respons pantas dan laporan prestasi berkala.",
+    dairy_t:"Tenusu & Produk Derivatif", dairy_sub:"Susu segar dan tenusu tempatan berkualiti — dari ladang kami ke dapur dan hotel anda, melalui kontrak tahunan",
+    d1_t:"Susu segar tempatan", d1_p:"Susu segar 100% dari ladang tempatan kami, dipasteur dan disejukkan mengikut piawaian keselamatan makanan tertinggi.", d1_tag:"Segar setiap hari",
+    d2_t:"Yogurt & laban segar", d2_p:"Yogurt semula jadi dan laban diperam secara tradisional, sesuai untuk dapur Arab, hotel dan kedai roti.", d2_tag:"Tanpa bahan tambahan",
+    d3_t:"Keju segar", d3_p:"Keju putih, halloumi dan keju lembut dibuat setiap minggu dalam kuantiti kontrak tetap.", d3_tag:"Dibuat tempatan",
+    d4_t:"Mentega & ghee", d4_p:"Mentega semula jadi dan ghee tradisional yang diperam daripada susu tempatan — rasa asli dan kualiti konsisten.", d4_tag:"Rasa asli",
+    d5_t:"Krim & qishta", d5_p:"Krim putar dan qishta segar dalam pek sedia dapur, sesuai untuk pencuci mulut dan minuman panas.", d5_tag:"Rantaian sejuk",
+    d6_t:"Labneh & pencicah tenusu", d6_p:"Labneh ditapis dan pencicah tenusu sedia hidang — dibungkus mengikut keperluan restoran anda.", d6_tag:"Sedia hidang",
+    dairy_btn:"Minta senarai harga kontrak",
+    live_t:"Ternakan Tempatan", live_sub:"Kambing biri-biri, kambing dan lembu tempatan dengan kesihatan terdokumen — berat, baka dan bekalan berjadual sepanjang tahun",
+    l1_t:"Biri-biri & kambing", l1_p:"Baka tempatan dan kacukan dengan berat hidup 20 hingga 45 kg, berserta sijil kesihatan sebelum penghantaran.",
+    l2_t:"Lembu & lembu jantan", l2_p:"Bekalan berjadual untuk restoran dan rumah sembelih melalui kontrak bulanan atau tahunan, pada berat mengikut spesifikasi anda.",
+    l3_t:"Dokumentasi & sijil kesihatan", l3_p:"Setiap kelompok disertakan dokumen asal, sijil kesihatan dan laporan pematuhan sebelum penghantaran.",
+    gallery_t:"Galeri", gallery_sub:"Sekilas pandang ladang, produk harian kami dan rantaian sejuk sebelum penghantaran",
+    g1:"Padang ragut hijau dan ragutan semula jadi", g2:"Ternakan tempatan dengan kesihatan terdokumen", g3:"Operasi ladang harian",
+    g4:"Pembotolan susu segar", g5:"Produk tenusu segar", g6:"Rantaian sejuk hingga ke pintu dapur anda",
+    why_t:"Mengapa Amanah Green?", why_sub:"Kerana kesinambungan bekalan anda bukan perkara kecil — ia asas dapur anda",
+    w1:"Harga ditetapkan dalam kontrak melindungi anda daripada turun naik pasaran mendadak.",
+    w2:"Jadual penghantaran mingguan tetap dengan tetingkap masa dipersetujui.",
+    w3:"Kebolehkesanan penuh dari ladang hingga penghantaran, dengan laporan pematuhan.",
+    w4:"Pasukan jualan yang fasih dalam bahasa Arab, Inggeris dan Melayu.",
+    w5:"Pilihan bayaran separa dan tertunda untuk pelanggan berkontrak.",
+    whyv_t:"Perkongsian tahunan, bukan urus niaga sekali",
+    whyv_p:"Satu kontrak meliputi keperluan ternakan dan tenusu anda sepanjang tahun — dengan kuantiti, harga dan tarikh yang anda ketahui lebih awal, serta pengurus akaun yang mengikuti pesanan anda dari panggilan pertama hingga penghantaran terakhir.",
+    vision_t:"Selaras dengan Wawasan Malaysia 2030",
+    vision_p:"Kami menyokong keselamatan makanan negara melalui hasil tempatan 100%, pengurangan kebergantungan import dan rantaian sejuk yang lebih cekap — kerana ladang lestari bermakna dapur lestari.",
+    testi_t:"Ulasan Pelanggan", testi_sub:"Restoran, hotel dan peniaga ternakan yang bergantung pada kami untuk bekalan harian",
+    t1q:"Tepat pada masa dan harga tetap sepanjang tahun. Kami berhenti mencari pembekal lain selepas kontrak pertama.",
+    t1n:"Ahmed Al-Shami", t1r:"Pengurus Perolehan — Restoran Levant, Kuala Lumpur",
+    t2q:"Kualiti tenusu konsisten minggu demi minggu, dan rantaian sejuk sampai kepada kami dengan sempurna setiap kali.",
+    t2n:"Nur Aisyah", t2r:"Pengurus Dapur — Hotel Putrajaya",
+    t3q:"Bayaran separa sangat membantu kami pada awal musim, dan dokumentasi kesihatan setiap kelompok menjimatkan banyak masa.",
+    t3n:"Hassan bin Yusof", t3r:"Peniaga Ternakan — Johor Bahru",
+    dp_t:"Penghantaran & Bayaran", dp_sub:"Terma yang jelas dari awal — penghantaran percuma melebihi RM300 dan pilihan bayaran fleksibel untuk kontrak",
+    dp_del_t:"Penghantaran", dp_del_sub:"Rangkaian penghantaran sejuk di Semenanjung, dan rakan dilantik untuk Sabah dan Sarawak",
+    dl1_t:"Percuma melebihi RM300", dl1_p:"Bagi setiap pesanan atau penghantaran kontrak melebihi RM300, di Semenanjung Malaysia.",
+    dl2_t:"Pengangkutan sejuk", dl2_p:"Lori berpendingin dan kotak haba untuk produk segar, dengan pemeriksaan suhu semasa penghantaran.",
+    dl3_t:"Jadual penghantaran tetap", dl3_p:"Satu atau dua hari ditetapkan seminggu bagi setiap pelanggan, dengan notis 24 jam sebelum penghantaran.",
+    dl4_t:"Sabah & Sarawak", dl4_p:"Liputan melalui rakan logistik dilantik, dengan penghantaran mingguan atau dua minggu sekali mengikut jumlah.",
+    dl_note:"💰 Bayaran penghantaran nominal dikenakan hanya pada pesanan di bawah RM300, dan dinyatakan dengan jelas dalam sebut harga sebelum pengesahan.",
+    dp_pay_t:"Bayaran", dp_pay_sub:"Bayar mengikut aliran tunai anda — tunai, digital, atau ansuran kontrak",
+    py1_t:"Tunai semasa terima (COD)", py1_p:"Tunai atau kad semasa penghantaran.",
+    py2_t:"Pindahan bank / DuitNow", py2_p:"Pindahan segera atau bayaran DuitNow QR, dengan resit rasmi bagi setiap transaksi.",
+    py3_t:"FPX & kad", py3_p:"Bayaran FPX dalam talian dan kad kredit/debit utama.",
+    py4_t:"E-dompet", py4_p:"Touch 'n Go eWallet, GrabPay dan Boost — untuk pesanan kecil dan sederhana.",
+    py5_t:"Separa / tertunda kontrak", py5_p:"Deposit 30% semasa menandatangani, baki dalam 30 hari atau ansuran bulanan mengikut saiz kontrak.",
+    loc_t:"Lokasi Kami", loc_sub:"Lawati ladang atau hubungi kami untuk mengatur lawatan tapak bagi pasukan dapur anda",
+    loc1_t:"Alamat ladang", loc1_p:"Kawasan pertanian Kampung, Sepang, Selangor — Malaysia",
+    loc2_t:"Waktu operasi", loc2_p:"Sabtu – Khamis: 8:00 pagi – 6:00 petang",
+    loc3_t:"Kawasan liputan", loc3_p:"Semua negeri di Semenanjung + Sabah dan Sarawak",
+    loc_note:"Lawatan adalah dengan temujanji sahaja bagi melindungi langkah biokeselamatan ladang — hubungi kami di WhatsApp untuk menempah.",
+    visit_t:"Sedia berkhidmat untuk dapur anda mulai minggu depan",
+    visit_p:"Hantar keperluan bulanan anggaran anda dan kami akan kembali dengan sebut harga kontrak serta jadual penghantaran yang sesuai dalam satu hari bekerja.",
+    visit_btn:"Sembang di WhatsApp",
+    contact_t:"Hubungi Kami", contact_sub:"Minta sebut harga atau kontrak tahunan — kami jawab setiap pertanyaan dalam satu hari bekerja",
+    ci_t:"Maklumat perhubungan",
+    ci_addr_t:"Alamat", ci_addr_p:"Kawasan pertanian Kampung, Sepang, Selangor, Malaysia",
+    ci_phone_t:"Telefon", ci_wa_t:"WhatsApp (paling pantas)", ci_mail_t:"E-mel",
+    ci_pay_t:"Bayaran", ci_pay_p:"COD · Pindahan bank · FPX · DuitNow · e-dompet · separa/tertunda untuk kontrak",
+    ph_name:"Nama", ph_phone:"Nombor telefon / WhatsApp", ph_biz:"Nama restoran / hotel / kedai",
+    ph_msg:"Keperluan bulanan anggaran anda (ternakan / tenusu) dan bandar anda",
+    form_btn:"Hantar permintaan di WhatsApp",
+    form_note:"🔒 Maklumat anda digunakan hanya untuk menjawab pertanyaan anda — kami tidak berkongsi dengan pihak lain.",
+    f_about:"Ladang Malaysia yang mengkhusus dalam ternakan tempatan dan tenusu segar melalui kontrak tahunan kepada restoran, hotel dan peniaga ternakan.",
+    f_links:"Pautan pantas", f_products:"Produk kami", f_contact:"Hubungi",
+    f_hours:"Sabtu – Khamis: 8:00 pagi – 6:00 petang",
+    f_bottom:"© 2026 Amanah Green Farm. Hak cipta terpelihara — hasil tempatan 100% dan Halal bertauliah."
+  }
+};
+
+const AR_ORIGINAL = {};
+document.querySelectorAll('[data-i18n]').forEach(el => {
+  AR_ORIGINAL[el.dataset.i18n] = el.innerHTML;
+});
+const PH_ORIGINAL = {};
+document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+  PH_ORIGINAL[el.dataset.i18nPh] = el.placeholder;
+});
+
+function setLang(lang, btn) {
+  document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  const dict = lang === 'ar' ? AR_ORIGINAL : I18N[lang];
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const k = el.dataset.i18n;
+    if (dict[k] !== undefined) el.innerHTML = dict[k];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+    const k = el.dataset.i18nPh;
+    if (lang === 'ar') { el.placeholder = PH_ORIGINAL[k]; }
+    else if (I18N[lang][k] !== undefined) { el.placeholder = I18N[lang][k]; }
+  });
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+  try { localStorage.setItem('agf-lang', lang); } catch (e) {}
+}
+
+function sendWhatsApp(e) {
+  e.preventDefault();
+  const lang = document.documentElement.lang || 'ar';
+  const name = document.getElementById('f-name').value.trim();
+  const phone = document.getElementById('f-phone').value.trim();
+  const biz = document.getElementById('f-biz').value.trim();
+  const msg = document.getElementById('f-msg').value.trim();
+  const lead = {
+    ar: 'السلام عليكم، أريد عرض سعر تعاقدي.',
+    en: 'Hello, I would like a contractual quotation.',
+    ms: 'Salam, saya ingin sebut harga kontrak.'
+  }[lang] || 'Hello, I would like a contractual quotation.';
+  const L = {
+    ar: ['الاسم', 'الهاتف', 'المنشأة', 'الاحتياج'],
+    en: ['Name', 'Phone', 'Business', 'Requirement'],
+    ms: ['Nama', 'Telefon', 'Perniagaan', 'Keperluan']
+  }[lang] || ['Name', 'Phone', 'Business', 'Requirement'];
+  const text = lead + '\n' + L[0] + ': ' + name + '\n' + L[1] + ': ' + phone +
+    (biz ? '\n' + L[2] + ': ' + biz : '') + '\n' + L[3] + ': ' + msg;
+  window.open('https://wa.me/60123456789?text=' + encodeURIComponent(text), '_blank');
+}
+
+(function restoreLang(){
+  try {
+    const saved = localStorage.getItem('agf-lang');
+    if (saved && saved !== 'ar' && I18N[saved]) {
+      const btn = document.querySelector('.lang-switch button[data-lang="' + saved + '"]');
+      setLang(saved, btn);
+    }
+  } catch (e) {}
+})();
+
+</script>
+</body>
+</html>
